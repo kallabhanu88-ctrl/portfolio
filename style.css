@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+body{
+    background: rgb(225, 199, 216);
+    color: #2323e9;
+}
+header{
+    background: yellowgreen;
+    color: paleturquoise;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* position: sticky; */
+    top: 0;
+}
+nav a{
+    color: purple;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+nav a:hover{
+    color: #38bdf8;
+}
+section{
+    height: 100vh;
+    display: none;
+    justify-content: first baseline;
+    align-items: center;
+    flex-direction: column;
+}
+.page {
+    height: 90vh;
+    display: none;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+}
+/* First screen visible */
+#main {
+    display: flex;
+    
+}
+
+/* Show home when clicked */
+#home:target {
+    display: flex;
+   
+}
+/* Show clicked section */
+.page:target {
+    display: flex;
+}
+/* Hide main when any section is clicked */
+.page:target ~ #main {
+    display: none;
+}
+.home{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.home h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+.home p{
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+.btn {
+    display: inline-block;
+    background: #38bdf8;
+    color: #fff;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.btn:hover{
+    background: #0284c7;
+}
+.box:hover{
+    transform: translateY(-5px);
+}
+form input, form textarea{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+footer{
+    background: #1e293b;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+}
